@@ -1,0 +1,210 @@
+{
+  "id": "2026-08-18-201016",
+  "generated_at": "2026-08-18T12:10:16.545121164Z",
+  "language": "zh",
+  "pages": [
+    {
+      "slug": "1-xiang-mu-gai-lan",
+      "title": "项目概览",
+      "file": "1-xiang-mu-gai-lan.md",
+      "section": "快速上手",
+      "level": "Beginner"
+    },
+    {
+      "slug": "2-kuai-su-kai-shi",
+      "title": "快速开始",
+      "file": "2-kuai-su-kai-shi.md",
+      "section": "快速上手",
+      "level": "Beginner"
+    },
+    {
+      "slug": "3-an-zhuang-yu-yun-xing-fang-shi",
+      "title": "安装与运行方式",
+      "file": "3-an-zhuang-yu-yun-xing-fang-shi.md",
+      "section": "快速上手",
+      "level": "Beginner"
+    },
+    {
+      "slug": "4-pei-zhi-mo-xing-yu-gong-ying-shang",
+      "title": "配置模型与供应商",
+      "file": "4-pei-zhi-mo-xing-yu-gong-ying-shang.md",
+      "section": "快速上手",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "5-zheng-ti-jia-gou-yu-monorepo-jie-gou",
+      "title": "整体架构与 Monorepo 结构",
+      "file": "5-zheng-ti-jia-gou-yu-monorepo-jie-gou.md",
+      "section": "深入理解",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "6-wang-guan-qing-qiu-chu-li-liu-shui-xian",
+      "title": "网关请求处理流水线",
+      "file": "6-wang-guan-qing-qiu-chu-li-liu-shui-xian.md",
+      "section": "深入理解",
+      "group": "核心网关与路由",
+      "level": "Advanced"
+    },
+    {
+      "slug": "7-lu-you-pei-zhi-bian-yi-yu-mo-xing-jie-xi",
+      "title": "路由配置编译与模型解析",
+      "file": "7-lu-you-pei-zhi-bian-yi-yu-mo-xing-jie-xi.md",
+      "section": "深入理解",
+      "group": "核心网关与路由",
+      "level": "Advanced"
+    },
+    {
+      "slug": "8-lu-you-ce-lue-yin-qing-yu-jiao-ben-yun-xing-shi",
+      "title": "路由策略引擎与脚本运行时",
+      "file": "8-lu-you-ce-lue-yin-qing-yu-jiao-ben-yun-xing-shi.md",
+      "section": "深入理解",
+      "group": "核心网关与路由",
+      "level": "Advanced"
+    },
+    {
+      "slug": "9-xie-yi-gua-pei-yu-mo-xing-zhong-xie",
+      "title": "协议适配与模型重写",
+      "file": "9-xie-yi-gua-pei-yu-mo-xing-zhong-xie.md",
+      "section": "深入理解",
+      "group": "核心网关与路由",
+      "level": "Advanced"
+    },
+    {
+      "slug": "10-gong-ying-shang-yu-she-yu-mu-lu-ti-xi",
+      "title": "供应商预设与目录体系",
+      "file": "10-gong-ying-shang-yu-she-yu-mu-lu-ti-xi.md",
+      "section": "深入理解",
+      "group": "供应商与凭据管理",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "11-ping-ju-chi-xian-liu-yu-leng-que-ji-zhi",
+      "title": "凭据池、限流与冷却机制",
+      "file": "11-ping-ju-chi-xian-liu-yu-leng-que-ji-zhi.md",
+      "section": "深入理解",
+      "group": "供应商与凭据管理",
+      "level": "Advanced"
+    },
+    {
+      "slug": "12-zhang-hu-fu-wu-yu-mo-xing-zi-dong-shua-xin",
+      "title": "账户服务与模型自动刷新",
+      "file": "12-zhang-hu-fu-wu-yu-mo-xing-zi-dong-shua-xin.md",
+      "section": "深入理解",
+      "group": "供应商与凭据管理",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "13-fusion-shi-jue-yu-wang-luo-sou-suo-mcp",
+      "title": "Fusion 视觉与网络搜索 MCP",
+      "file": "13-fusion-shi-jue-yu-wang-luo-sou-suo-mcp.md",
+      "section": "深入理解",
+      "group": "能力扩展",
+      "level": "Advanced"
+    },
+    {
+      "slug": "14-gong-ju-fa-xian-yu-toolhub-ji-cheng",
+      "title": "工具发现与 ToolHub 集成",
+      "file": "14-gong-ju-fa-xian-yu-toolhub-ji-cheng.md",
+      "section": "深入理解",
+      "group": "能力扩展",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "15-shang-xia-wen-gui-dang-yu-xu-jie",
+      "title": "上下文归档与续接",
+      "file": "15-shang-xia-wen-gui-dang-yu-xu-jie.md",
+      "section": "深入理解",
+      "group": "能力扩展",
+      "level": "Advanced"
+    },
+    {
+      "slug": "16-qing-qiu-ri-zhi-yu-yuan-shi-zhui-zong",
+      "title": "请求日志与原始追踪",
+      "file": "16-qing-qiu-ri-zhi-yu-yuan-shi-zhui-zong.md",
+      "section": "深入理解",
+      "group": "可观测性与用量",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "17-yong-liang-tong-ji-yu-ji-fei-gui-yin",
+      "title": "用量统计与计费归因",
+      "file": "17-yong-liang-tong-ji-yu-ji-fei-gui-yin.md",
+      "section": "深入理解",
+      "group": "可观测性与用量",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "18-ben-di-dai-li-yu-xi-tong-zheng-shu",
+      "title": "本地代理与系统证书",
+      "file": "18-ben-di-dai-li-yu-xi-tong-zheng-shu.md",
+      "section": "深入理解",
+      "group": "客户端集成",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "19-duo-zhi-neng-ti-jie-ru-cdp-yu-ben-di-gong-ying-shang",
+      "title": "多智能体接入（CDP 与本地供应商）",
+      "file": "19-duo-zhi-neng-ti-jie-ru-cdp-yu-ben-di-gong-ying-shang.md",
+      "section": "深入理解",
+      "group": "客户端集成",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "20-electron-zhuo-mian-ying-yong-jia-gou",
+      "title": "Electron 桌面应用架构",
+      "file": "20-electron-zhuo-mian-ying-yong-jia-gou.md",
+      "section": "平台与界面",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "21-ipc-tong-dao-yu-zhu-jin-cheng-fu-wu",
+      "title": "IPC 通道与主进程服务",
+      "file": "21-ipc-tong-dao-yu-zhu-jin-cheng-fu-wu.md",
+      "section": "平台与界面",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "22-web-guan-li-fu-wu-yu-ui",
+      "title": "Web 管理服务与 UI",
+      "file": "22-web-guan-li-fu-wu-yu-ui.md",
+      "section": "平台与界面",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "23-cli-ru-kou-yu-pei-zhi-wen-jian-guan-li",
+      "title": "CLI 入口与配置文件管理",
+      "file": "23-cli-ru-kou-yu-pei-zhi-wen-jian-guan-li.md",
+      "section": "平台与界面",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "24-gou-jian-da-bao-yu-fa-bu-liu-cheng",
+      "title": "构建、打包与发布流程",
+      "file": "24-gou-jian-da-bao-yu-fa-bu-liu-cheng.md",
+      "section": "工程化与部署",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "25-docker-yu-rong-qi-hua-bu-shu",
+      "title": "Docker 与容器化部署",
+      "file": "25-docker-yu-rong-qi-hua-bu-shu.md",
+      "section": "工程化与部署",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "26-ce-shi-ce-lue-yu-jia-gou-yue-shu",
+      "title": "测试策略与架构约束",
+      "file": "26-ce-shi-ce-lue-yu-jia-gou-yue-shu.md",
+      "section": "工程化与部署",
+      "level": "Advanced"
+    },
+    {
+      "slug": "27-wen-dang-zhan-dian-yu-guo-ji-hua",
+      "title": "文档站点与国际化",
+      "file": "27-wen-dang-zhan-dian-yu-guo-ji-hua.md",
+      "section": "工程化与部署",
+      "level": "Intermediate"
+    }
+  ]
+}
